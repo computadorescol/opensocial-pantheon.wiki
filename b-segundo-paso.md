@@ -33,16 +33,30 @@ PHP Fatal error:  require(): Failed opening required 'Composer/autoload.php' (in
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~$ composer.phar
 composer.phar: orden no encontrada
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~$ php composer.phar
+
+
    ______
   / ____/___  ____ ___  ____  ____  ________  _____
  / /   / __ \/ __ `__ \/ __ \/ __ \/ ___/ _ \/ ___/
 / /___/ /_/ / / / / / / /_/ / /_/ (__  )  __/ /
 \____/\____/_/ /_/ /_/ .___/\____/____/\___/_/
                     /_/
-Composer version 1.10.5 2020-04-10 11:44:22
 
 
-pasos :
+Composer version 1.10.5 2020-04-10 11:44:22  y  
+
+lo volvemos GLOBALLY
+
+mv composer.phar /usr/local/bin/composer
+
+si no deja..necesita sudo 
+
+sudo mv composer.phar /usr/local/bin/composer
+
+listo composer y globallly.
+
+
+los pasos de opensocial son  :
 
 
 https://github.com/lquessenberry/opensocialonpantheon
