@@ -1,8 +1,14 @@
-cuaderno 10 pagina n° 969 ..
+cuaderno 10 pagina n° 969 ..instala cion de distribucion open_ social
+
+cuaderno 6 pagina n° 579 ..instalacion de composer..ir a getcomposer.org
+
+
+
+
 
 https://github.com/lquessenberry/opensocialonpantheon
 
-ejecutar en terminal en modo git ...
+ejecutar en terminal, y poner  en modo git  en pantheon...
 
 $ git clone https://github.com/lquessenberry/OpenSocialOnPantheon.git my-site
 
