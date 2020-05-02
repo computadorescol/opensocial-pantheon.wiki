@@ -1,9 +1,11 @@
+recursos :
+
 cuaderno 10 pagina n° 969 ..instala cion de distribucion open_ social
 
 cuaderno 6 pagina n° 579 ..instalacion de composer..ir a getcomposer.org
 
 
-
+pasos :
 
 
 https://github.com/lquessenberry/opensocialonpantheon
