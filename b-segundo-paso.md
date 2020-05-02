@@ -11,6 +11,36 @@ php -r "if (hash_file('sha384', 'composer-setup.php') === 'e0012edf3e80b6978849f
 php composer-setup.php
 php -r "unlink('composer-setup.php');"
 
+cuando finaliza esta descarga , escribo en el promt ,
+
+    >  php composer.phar
+
+y el **outpout** es asi :+1: 
+ubuntu40@ubuntu40-Dell-System-XPS-L502X:~$ php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+ubuntu40@ubuntu40-Dell-System-XPS-L502X:~$ php -r "if (hash_file('sha384', 'composer-setup.php') === 'e0012edf3e80b6978849f5eff0d4b4e4c79ff1609dd1e613307e16318854d24ae64f26d17af3ef0bf7cfb710ca74755a') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
+Installer verified
+ubuntu40@ubuntu40-Dell-System-XPS-L502X:~$ php composer-setup.php
+All settings correct for using Composer
+Downloading...
+
+Composer (version 1.10.5) successfully installed to: /home/ubuntu40/composer.phar
+Use it: php composer.phar
+
+ubuntu40@ubuntu40-Dell-System-XPS-L502X:~$ php -r "unlink('composer-setup.php');"
+ubuntu40@ubuntu40-Dell-System-XPS-L502X:~$ composer --version
+PHP Warning:  require(Composer/autoload.php): failed to open stream: No such file or directory in /usr/bin/composer on line 8
+PHP Fatal error:  require(): Failed opening required 'Composer/autoload.php' (include_path=':/usr/share/kopano/php') in /usr/bin/composer on line 8
+ubuntu40@ubuntu40-Dell-System-XPS-L502X:~$ composer.phar
+composer.phar: orden no encontrada
+ubuntu40@ubuntu40-Dell-System-XPS-L502X:~$ php composer.phar
+   ______
+  / ____/___  ____ ___  ____  ____  ________  _____
+ / /   / __ \/ __ `__ \/ __ \/ __ \/ ___/ _ \/ ___/
+/ /___/ /_/ / / / / / / /_/ / /_/ (__  )  __/ /
+\____/\____/_/ /_/ /_/ .___/\____/____/\___/_/
+                    /_/
+Composer version 1.10.5 2020-04-10 11:44:22
+
 
 pasos :
 
