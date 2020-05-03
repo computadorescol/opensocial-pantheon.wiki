@@ -100,17 +100,20 @@ becc8ad09b2f@codeserver.dev.c330c55a-6f6c-4ecc-92b7-becc8ad09b2f.drush.in:2222/~
 
 $ git push --force origin master
 
-para cada site ó proyecto  cambia el id@id
+    fin comandos
 
-Replace `my-site` with the name that you gave your Pantheon site, 
+ayuda :        para cada site ó proyecto  cambia el id@id
 
-and replace        **ssh://ID@ID.drush.in:2222/~/repository.git** 
+ayuda :       Replace `my-site` with the name that you gave your Pantheon site, 
 
-with the URL from the **middle** of the SSH   clone   URL from the Connection Info popup dialog on your
+ayuda  :      and replace        **ssh://ID@ID.drush.in:2222/~/repository.git** 
 
-pantheon dashboard.
+ayuda :       with the URL from the **middle** of the SSH   clone   URL from the 
 
-# despues de estos comandos voy al dashboard y cambio a modo **SFTP** 
+ayuda :      Connection Info popup dialog on your pantheon dashboard.
+
+
+## # despues de estos comandos voy al dashboard y cambio a modo **SFTP** 
 
 y visit ## development site
 
