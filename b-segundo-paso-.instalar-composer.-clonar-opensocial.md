@@ -91,9 +91,9 @@ $ git commit -m "web and vendor directory from composer install"
 
 $ git remote set-url origin ssh://ID@ID.drush.in:2222/~/repository.git 
 
-de esta forma : git remote set-url origin  ssh://codeserver.dev.c330c55a-6f6c-4ecc-92b7-
+       de esta forma : git remote set-url origin  ssh://codeserver.dev.c330c55a-6f6c-4ecc-92b7-
 
-becc8ad09b2f@codeserver.dev.c330c55a-6f6c-4ecc-92b7-becc8ad09b2f.drush.in:2222/~/repository.git 
+       becc8ad09b2f@codeserver.dev.c330c55a-6f6c-4ecc-92b7-becc8ad09b2f.drush.in:2222/~/repository.git 
  
 
 
