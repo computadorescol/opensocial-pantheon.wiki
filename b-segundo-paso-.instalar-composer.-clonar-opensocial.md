@@ -1,21 +1,31 @@
 recursos :
 
-cuaderno 10 pagina n° 969 ..instala cion de distribucion open_ social
+cuaderno 10 pagina n° 960 y 969 ..instalacion de distribucion   open_ social
 
-cuaderno 6 pagina n° 579 ..instalacion de composer..ir a getcomposer.org
+cuaderno 6 pagina n° 579 ..       instalacion de composer..   ir a getcomposer.org
 
 copiar y pegar en terminal en raiz, todo este script de una :
 
 php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
-php -r "if (hash_file('sha384', 'composer-setup.php') === 'e0012edf3e80b6978849f5eff0d4b4e4c79ff1609dd1e613307e16318854d24ae64f26d17af3ef0bf7cfb710ca74755a') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
+
+php -r "if (hash_file('sha384', 'composer-setup.php') === 
+
+'e0012edf3e80b6978849f5eff0d4b4e4c79ff1609dd1e613307e16318854d24ae64f26d17af3ef0bf7cfb710ca74755a') { 
+
+echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo 
+
+PHP_EOL;"
+
 php composer-setup.php
+
 php -r "unlink('composer-setup.php');"
+
 
 cuando finaliza esta descarga , escribo en el prompt ,
 
     >  php composer.phar
 
-y el **outpout** es asi :+1: 
+y el **outpout** es asi : 
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~$ php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~$ php -r "if (hash_file('sha384', 'composer-setup.php') === 'e0012edf3e80b6978849f5eff0d4b4e4c79ff1609dd1e613307e16318854d24ae64f26d17af3ef0bf7cfb710ca74755a') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
 Installer verified
@@ -51,19 +61,19 @@ mv composer.phar /usr/local/bin/composer
 
 si no deja..necesita sudo 
 
-sudo mv composer.phar /usr/local/bin/composer
+              sudo mv composer.phar /usr/local/bin/composer
 
 listo composer y globallly.
 
 
-los pasos de opensocial son  :
+los pasos de ## **opensocial** son  :
 
 
-https://github.com/lquessenberry/opensocialonpantheon
+        https://github.com/lquessenberry/opensocialonpantheon
 
 ejecutar en terminal de ubuntu 18.04,
 
-iniciar en pantheon NEW SITE , esperar 2 minutos  y poner  en modo git  en pantheon...
+iniciar en pantheon NEW SITE , esperar 2 minutos  y poner  en modo **git**  en pantheon...
 
 en terminal 
 
@@ -86,7 +96,7 @@ $ git remote set-url origin ssh://ID@ID.drush.in:2222/~/repository.git
 **e04439484d24@codeserver.dev.5ec758f4-e1b5-4755-98a4-e04439484d24.**drush.in:2222/~/repository.git 
 
 
-   para cada site cambia el id@id
+   para cada site ó proyecto  cambia el id@id
 
 
 
@@ -108,7 +118,7 @@ y aparece el instalador de Drupal 8 ...
 
 elijo idioma español e inicia la instalacion (nota : en la anterior instalacion aparecia la opcion
 
-de : opensocial 8.x -1.x, pero  en esta inicio de una la instlacion de Opensocial.)
+de : opensocial 8.x -1.x, pero  en esta inició de una la instalacion de Opensocial.)
 
 la duracion de la instalacion es de unos 4 minutos.
 
