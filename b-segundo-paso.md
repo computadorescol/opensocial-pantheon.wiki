@@ -61,7 +61,11 @@ los pasos de opensocial son  :
 
 https://github.com/lquessenberry/opensocialonpantheon
 
-ejecutar en terminal, y poner  en modo git  en pantheon...
+ejecutar en terminal de ubuntu 18.04,
+
+iniciar en pantheon NEW SITE , esperar 2 minutos  y poner  en modo git  en pantheon...
+
+en terminal 
 
 $ git clone https://github.com/lquessenberry/OpenSocialOnPantheon.git my-site
 
