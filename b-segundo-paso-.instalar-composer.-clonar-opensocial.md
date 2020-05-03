@@ -100,4 +100,12 @@ with the URL from the **middle** of the SSH   clone   URL from the Connection In
 
 pantheon dashboard.
 
+despues de estos comandos voy al dashboard y cambio a modo **SFTP** 
 
+y visit ## development site
+
+y aparece el instalador de Drupal 8 ...
+
+elijo idioma español e inicia la instalacion (nota : en la anterior instalacion aparecia la opcion
+
+de : opensocial 8.x -1.x, en esta inicio de una la instlacion de Opensocial.)
