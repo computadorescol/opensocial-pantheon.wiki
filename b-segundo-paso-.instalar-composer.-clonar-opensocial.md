@@ -11,7 +11,7 @@ php -r "if (hash_file('sha384', 'composer-setup.php') === 'e0012edf3e80b6978849f
 php composer-setup.php
 php -r "unlink('composer-setup.php');"
 
-cuando finaliza esta descarga , escribo en el promt ,
+cuando finaliza esta descarga , escribo en el prompt ,
 
     >  php composer.phar
 
@@ -108,4 +108,12 @@ y aparece el instalador de Drupal 8 ...
 
 elijo idioma español e inicia la instalacion (nota : en la anterior instalacion aparecia la opcion
 
-de : opensocial 8.x -1.x, en esta inicio de una la instlacion de Opensocial.)
+de : opensocial 8.x -1.x, pero  en esta inicio de una la instlacion de Opensocial.)
+
+la duracion de la instalacion es de unos 4 minutos.
+
+nota 1 . en la ultima parte de la instalacion de los modulos aparece un :Warning ,,en color rojo..
+
+        simplemente hacer click en el unico enlace que hay y que es la pagina de error y sola la 
+
+         instalacion continua y en 1 minuto mas ya está completada. ok. 
