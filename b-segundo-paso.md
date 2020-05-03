@@ -79,5 +79,10 @@ $ git remote set-url origin ssh://ID@ID.drush.in:2222/~/repository.git
 
 $ git push --force origin master
 
+Replace my-site with the name that you gave your Pantheon site, 
+
+and replace ssh://ID@ID.drush.in:2222/~/repository.git with the URL from the **middle** of the SSH clone 
+
+URL from the Connection Info popup dialog on your dashboard.
 
 
