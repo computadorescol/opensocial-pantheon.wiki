@@ -110,7 +110,7 @@ with the URL from the **middle** of the SSH   clone   URL from the Connection In
 
 pantheon dashboard.
 
-despues de estos comandos voy al dashboard y cambio a modo **SFTP** 
+# despues de estos comandos voy al dashboard y cambio a modo **SFTP** 
 
 y visit ## development site
 
