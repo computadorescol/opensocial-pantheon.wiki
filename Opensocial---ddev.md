@@ -85,6 +85,15 @@ passw   :   d702d702
 LISTO  !!!  LISTO !!!
 ya est el site en mi local environment...😀😄
 
+             RESUMEN  DE COMO INSTALAR OPENSOCIAL VERSION 10.0.1 EN DDEV
+PASO 1 :composer create-project goalgorilla/social_template:dev-master DIRECTORY --no-interaction
+PASO 2 : cd DIRECTORY
+        y escribo  : ddev config 
+PASO 3:             ddev start
+PASO 4	:           ddev launch     
+PASO 5 :     drupal > instalacion normal
+ esos son los pasos..
+
 bien reviso lo que hay..
 a mano izquierda en forma vertical el menu en español..tengo que entender que significa en español.
 el menu de home explore sigue en idioma ingles.
