@@ -1,24 +1,29 @@
 6:55 pm                     "INICIO DE SOLVED !!!!   SOLVED  
 detengo drupaltraining asi : ddev stop y repito linea 726  (el output va hasta linea 1060)
-escribo :  composer create-project goalgorilla/social_template:dev-master DIRECTORY --no-interaction
+
+escribo :  `composer create-project goalgorilla/social_template:dev-master DIRECTORY --no-interaction`
+
 que es el script del https://github.com/goalgorilla/social_template/blob/master/README.md  y 
  Composer will create a new directory called DIRECTORY
    si descarga los files.
                   ahora hago   :  cd DIRECTORY
-  y escribo  : ddev config 
+  y                  escribo  : ddev config 
+
 en el nombre del project  escribo : misocial (este es el nombre que le di. puede ser medicos , sicologos)
-y luego escribo : ddev start desde $DIRECTORY .
+y luego escribo                : ddev start desde $DIRECTORY .
 y en 1 minuto aparece "succesfully started misocial"
 project can be reached at http://misocial.ddev.site
+
 el output de este proceso hasta aqui es asi :
 disco120-Aspire-5733Z:~$        cd DIRECTORY
-disco120@disco120-Aspire-5733Z:~/DIRECTORY$ ddev config
-This project root /home/disco120/DIRECTORY already contains a project named consultas2. You may want to remove the existing project with "ddev stop --unlist consultas2"
+disco120@disco120-Aspire-5733Z:~/DIRECTORY$ `ddev config`
+This project root /home/disco120/DIRECTORY already contains a project named consultas2. 
+You may want to remove the existing project with "ddev stop --unlist consultas2"
 disco120@disco120-Aspire-5733Z:~/DIRECTORY$ ddev stop --unlist consultas2
 unable to create project at project root '/home/disco120/consultas': project root /home/disco120/consultas does not exist
 Project consultas2 has been stopped.
 
-disco120@disco120-Aspire-5733Z:~/DIRECTORY$ ddev config
+disco120@disco120-Aspire-5733Z:~/DIRECTORY$ `**ddev config**`
 Creating a new ddev project config in the current directory (/home/disco120/DIRECTORY) 
 Once completed, your configuration will be written to /home/disco120/DIRECTORY/.ddev/config.yaml
  
