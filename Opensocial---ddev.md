@@ -71,7 +71,9 @@ Drupal ya está instalado
 (internet se detuvo, por eso el aviso)
 voy a Sublime text y solo aparece la carpeta /consultas pero vacia sin contenido.
 7:30  
-era que faltaba aun por instalar, entonces me devolvi hasta la pagina del "instalador y continué..
+era que faltaba aun por instalar, 
+(nota aqui continua el proceso de instalacion  ya que internet se habia detenido y por eso lo del aviso)
+entonces me **devolvi hasta la pagina del "instalador** y continué..
 aparece : install optional modules..  eleji algunos..continuar..
 y ahora aparece si : INSTALANDO OPENSOCIAL..
  y esta la barra de avance mostrando como va...  son las 7: 45 pm  7:56 100% d 133 mdls sntalads  nca la tadccn d sañl
