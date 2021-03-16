@@ -1,3 +1,5 @@
+
+
 6:55 pm                     "INICIO DE SOLVED !!!!   SOLVED  
 detengo drupaltraining asi : ddev stop y repito linea 726  (el output va hasta linea 1060)
 
@@ -84,6 +86,7 @@ passw   :   d702d702
  8 pm   actualiza traducciones y 8:03 pm lanza el site en la pagina donde estaba haciendo las traducciones.
 LISTO  !!!  LISTO !!!
 ya est el site en mi local environment...😀😄
+ hasta aqui sta crriendo en ddev solo misocial. drupaltraining esta detenido. ok
 
              RESUMEN  DE COMO INSTALAR OPENSOCIAL VERSION 10.0.1 EN DDEV
 PASO 1 :composer create-project goalgorilla/social_template:dev-master DIRECTORY --no-interaction
