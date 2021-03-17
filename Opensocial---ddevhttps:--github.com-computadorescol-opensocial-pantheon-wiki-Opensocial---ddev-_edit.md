@@ -7,7 +7,8 @@ escribo :  `composer create-project goalgorilla/social_template:dev-master DIREC
 
 que es el script del https://github.com/goalgorilla/social_template/blob/master/README.md  y 
  Composer will create a new directory called DIRECTORY
-   si descarga los files.
+   si descarga los files.  composer.json que es el que se necesita..
+y me cambio a DIRECTORY..
                   ahora hago   :  cd DIRECTORY
   y                  escribo  : ddev config 
 
