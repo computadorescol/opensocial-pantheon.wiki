@@ -49,32 +49,59 @@ Project name (DIRECTORY): "misocial
 The docroot is the directory from which your site is served.
 This is a relative path from your project root at /home/disco120/DIRECTORY 
 You may leave this value blank if your site files are in the project root 
+
 Docroot Location (html): 
-Found a drupal8 codebase at /home/disco120/DIRECTORY/html. (aqui es donde ddev informa que si ha hallado un codigo PHP)
-Project Type [backdrop, drupal6, drupal7, drupal8, drupal9, laravel, magento, magento2, php, shopware6, typo3, wordpress] (drupal8): drupal8
+
+Found a drupal8 codebase at /home/disco120/DIRECTORY/html. (aqui es donde ddev informa que si ha hallado un codigo 
+
+PHP)
+
+Project Type [backdrop, drupal6, drupal7, drupal8, drupal9, laravel, magento, magento2, php, shopware6, typo3, 
+
+wordpress] (drupal8): drupal8
+
 Ensuring write permissions for misocial 
+
 No settings.php file exists, creating one 
+
 Existing settings.php file includes settings.ddev.php 
+
 Configuration complete. You may now run 'ddev start'. 
+
 disco120@disco120-Aspire-5733Z:~/DIRECTORY$ ddev start
+
 Starting misocial... 
+
 Pushed mkcert rootca certs to ddev-global-cache/mkcert 
+
 Running   Command=ip address show dev docker0
+
 Creating volume "misocial-mariadb" with default driver 
+
 Building db 
+
 Building web 
+
 Creating ddev-misocial-db ... done
+
 Creating ddev-misocial-web ... done
+
 Creating ddev-misocial-dba ... done
  
 Creating ddev-router ... done
  
 Ensuring write permissions for misocial 
+
 Ensuring write permissions for misocial 
+
 Existing settings.php file includes settings.ddev.php 
+
 Successfully started misocial 
+
 Project can be reached at https://misocial.ddev.site https://127.0.0.1:49188 
+
 disco120@disco120-Aspire-5733Z:~/DIRECTORY$ ddev launch
+
 FIN output
 al ir al browser aparece la pantalla del instalador de Drupal 8  con Opensocial version 10.0.1
 elijo idioma : español
