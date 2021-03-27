@@ -10,7 +10,7 @@ que es el script del https://github.com/goalgorilla/social_template/blob/master/
    si descarga los files.  composer.json que es el que se necesita..
 y me cambio a DIRECTORY..
 
-                  ahora hago   :  cd DIRECTORY
+            ahora hago   :  cd DIRECTORY
 
   y                  escribo  : ddev config 
 
@@ -21,16 +21,27 @@ y en 1 minuto aparece "succesfully started misocial"
 project can be reached at http://misocial.ddev.site
 
 el output de este proceso hasta aqui es asi :
+
 disco120-Aspire-5733Z:~$        cd DIRECTORY
+
 disco120@disco120-Aspire-5733Z:~/DIRECTORY$ `ddev config`
+
 This project root /home/disco120/DIRECTORY already contains a project named consultas2. 
+
 You may want to remove the existing project with "ddev stop --unlist consultas2"
+
 disco120@disco120-Aspire-5733Z:~/DIRECTORY$ ddev stop --unlist consultas2
-unable to create project at project root '/home/disco120/consultas': project root /home/disco120/consultas does not exist
+
+unable to create project at project root '/home/disco120/consultas': project root /home/disco120/consultas does not 
+
+exist
+
 Project consultas2 has been stopped.
 
 disco120@disco120-Aspire-5733Z:~/DIRECTORY$ `**ddev config**`
+
 Creating a new ddev project config in the current directory (/home/disco120/DIRECTORY) 
+
 Once completed, your configuration will be written to /home/disco120/DIRECTORY/.ddev/config.yaml
  
 Project name (DIRECTORY): "misocial
