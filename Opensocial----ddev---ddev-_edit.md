@@ -9,10 +9,13 @@ que es el script del https://github.com/goalgorilla/social_template/blob/master/
  Composer will create a new directory called DIRECTORY
    si descarga los files.  composer.json que es el que se necesita..
 y me cambio a DIRECTORY..
+
                   ahora hago   :  cd DIRECTORY
+
   y                  escribo  : ddev config 
 
 en el nombre del project  escribo : misocial (este es el nombre que le di. puede ser medicos , sicologos)
+
 y luego escribo                : ddev start desde $DIRECTORY .
 y en 1 minuto aparece "succesfully started misocial"
 project can be reached at http://misocial.ddev.site
